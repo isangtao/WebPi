@@ -36,7 +36,7 @@ Inspired by Mario Zechner's Pi Coding Agent and built by Gemini3.8Flash, **WebPi
 | :--- | :--- | :--- |
 | **WebPi Interface** | Core web application | [**Launch WebPi**](https://isangtao.github.io/WebPi/WebPi.html) |
 | **WebPi Architecture** | System overview & UML docs | [**Read UML Docs**](https://isangtao.github.io/WebPi/Architecture/WebPiDoc%20%28Gemini3.8Flash%29.html) |
-| **LocalVault** | WebPi + Qwen3.5 bundle (Win/Mac/Linux) | [**4B (3.4GB)**](https://drive.google.com/file/d/1tcdLS9unWVMZMnG3t16idkGih_lRF6EU/view?usp=sharing) \| [**9B (6.7GB)**](https://drive.google.com/file/d/1xC1mRaNYmP5Y1NE47io_PCd0zY4EDpgy/view?usp=sharing) |
+| **LocalVault** | WebPi + Qwen3.5 bundle (Win/Mac/Linux) | [**4B (3.4GB)**](https://drive.google.com/file/d/1tcdLS9unWVMZMnG3t16idkGih_lRF6EU/view?usp=sharing) \| [**9B (6.7GB)**](https://drive.google.com/file/d/1ZK_RNOcID7U60g9T0kfDlEfyPhjEZJdO/view?usp=sharing) |
 
 ---
 
