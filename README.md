@@ -1,4 +1,4 @@
-# 🌐 WebPi 
+# 🌐 WebPi **This project has been superceded by [WebAgent] (https://github.com/isangtao/WebAgent)**
 
 ![WebPi Screenshot](https://isangtao.github.io/WebPi/Images/WebPi.png)
 
